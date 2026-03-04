@@ -1,0 +1,3 @@
+public enum Categoria {
+    ALIMENTACION, SERVICIOS, EDUCACION, SALUD, OCIO
+}
